@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Level 1 Tasks</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav container">
+        <a class="brand" href="index.html">Cognifyz</a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="level2.html">Level 2</a>
+          <a href="level3.html">Level 3</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container section">
+      <h1>Level 1 Deliverables</h1>
+      <p class="muted">A collection of HTML, CSS, and JavaScript mini-projects.</p>
+
+      <div class="demo-grid">
+        <section class="demo-card">
+          <h2>HTML & CSS Basics</h2>
+          <div class="demo-section">
+            <h3>Simple Webpage</h3>
+            <p class="muted">This section showcases a simple heading, paragraph, and image layout.</p>
+            <div class="demo-row">
+              <div>
+                <h4>Welcome to Cognifyz</h4>
+                <p>We build meaningful digital experiences through code.</p>
+              </div>
+              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='16' fill='%2339d98a'/%3E%3Ccircle cx='60' cy='50' r='28' fill='%2307111f'/%3E%3Cpath d='M34 95c8-18 18-27 26-27s18 9 26 27' fill='%2307111f'/%3E%3C/svg%3E" alt="Illustration" />
+            </div>
+          </div>
+
+          <div class="demo-section">
+            <h3>Basic Form</h3>
+            <form>
+              <input class="input" type="text" placeholder="Enter your email" />
+              <button type="submit">Submit</button>
+            </form>
+          </div>
+
+          <div class="demo-section">
+            <h3>Navigation Menu</h3>
+            <nav class="demo-row">
+              <a href="#">Home</a>
+              <a href="#">About</a>
+              <a href="#">Contact</a>
+            </nav>
+          </div>
+        </section>
+
+        <section class="demo-card">
+          <h2>JavaScript Interactions</h2>
+          <div class="demo-section">
+            <h3>Color Changing Button</h3>
+            <button id="color-btn" data-color="#4f7cff">Click me</button>
+          </div>
+
+          <div class="demo-section">
+            <h3>Time-Based Greeting</h3>
+            <p id="greeting">Hello there!</p>
+          </div>
+
+          <div class="demo-section">
+            <h3>Simple Calculator</h3>
+            <div class="demo-row">
+              <input id="num1" class="input" type="number" placeholder="First number" />
+              <span>+</span>
+              <input id="num2" class="input" type="number" placeholder="Second number" />
+              <button id="add-btn">Add</button>
+            </div>
+            <p id="sum-result" class="muted">Result: 0</p>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
